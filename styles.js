@@ -3,7 +3,7 @@ import { StyleSheet } from "react-native";
 export default StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: 'rgba(124, 89, 1, 1)',
+    backgroundColor: '#bc9880',
     alignItems: 'center',
     justifyContent: 'center',
     paddingTop: 40,

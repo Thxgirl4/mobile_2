@@ -27,6 +27,7 @@ export default function App() {
           component={InitialPage}
           options={{
             headerShown: false,
+            drawerItemStyle: { display: 'none' }
           }}
         />
         <Drawer.Screen name='Home' component={Home}/>
