@@ -1,0 +1,172 @@
+import { StyleSheet } from "react-native";
+
+export default StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: 'rgba(124, 89, 1, 1)',
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingTop: 40,
+    paddingHorizontal: 20,
+  },
+  titulo: {
+    fontSize: 20,
+    fontWeight: 700,
+    marginTop: 10,
+    fontFamily: 'Times New Roman',
+    color: '#ffffffff',
+    textAlign: 'center',
+    marginBottom: 40,
+    letterSpacing: 1,
+  },
+  input: {
+    backgroundColor: '#fcfcfcff',
+    borderBottomColor: '#2e0a0aff',
+    borderBottomWidth: 2,
+    padding: 10,
+    width: 350,
+    marginBottom: 20,
+    marginTop: 10,
+    borderRadius: 10,
+    fontFamily: 'Times New Roman',
+  },
+  botao: {
+    backgroundColor: '#583e0dff',
+    padding: 15,
+    borderRadius: 10,
+    marginBottom: 10,
+    width: '90%',
+    alignItems: 'center',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginTop: 10
+  },
+  botaoTexto: {
+    fontSize: 16,
+    color: '#000000ff',
+    marginBottom: 5,
+    fontFamily: 'Times New Roman',
+  },
+  
+  homeImage: {
+    width: 200,
+    height: 200,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: 20,
+    marginTop: -200,
+  },
+  // flatlist
+  listItem: {
+    backgroundColor: '#ffffff',
+    margin: 10,
+    padding: 15,
+    borderRadius: 8,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.1,
+    shadowRadius: 4,
+    elevation: 3,
+  },
+  itemText: {
+    fontSize: 16,
+    color: '#333',
+    marginBottom: 5,
+    fontFamily: 'Times New Roman',
+  },
+  itemTitle: {
+    fontSize: 18,
+    fontWeight: 'bold',
+    color: '#2c3e50',
+    marginBottom: 8,
+    fontFamily: 'Times New Roman',
+  },
+
+  //initial page
+  content: {
+    alignItems: 'center',
+    padding: 40,
+  },
+  title: {
+    fontSize: 32,
+    fontWeight: 'bold',
+    color: '#2e2616e5',
+    marginBottom: 10,
+    textAlign: 'center',
+    fontFamily: 'Times New Roman',
+  },
+  subtitle: {
+    fontSize: 18,
+    color: '#2e261670',
+    marginBottom: 50,
+    textAlign: 'center',
+    fontFamily: 'Times New Roman',
+  },
+  enterButton: {
+    flexDirection: 'row',
+    backgroundColor: '#583e0dff',
+    paddingHorizontal: 30,
+    paddingVertical: 15,
+    borderRadius: 25,
+    alignItems: 'center',
+    shadowColor: '#000',
+    shadowOffset: {
+      width: 0,
+      height: 2,
+    },
+    shadowOpacity: 0.25,
+    shadowRadius: 3.84,
+    elevation: 5,
+  },
+  icon: {
+    marginRight: 10,
+  },
+  buttonText: {
+    color: '#fff',
+    fontSize: 18,
+    fontWeight: '600',
+    fontFamily: 'Times New Roman',
+  },
+  image: {
+    width: 100,
+    height: 100,
+    alignItems: 'center',
+    marginBottom: 20,
+  },
+  
+  // services
+  servicesTitle: {
+    fontSize: 28,
+    fontWeight: '300',
+    color: '#2c3e50',
+    textAlign: 'center',
+    marginBottom: 40,
+    letterSpacing: 1,
+    fontFamily: 'Times New Roman',
+  },
+  servicesList: {
+    alignItems: 'center',
+    marginBottom: 20,
+  },
+  serviceItem: {
+    backgroundColor: '#e0dac7ff',
+    width: '100%',
+    paddingVertical: 18,
+    paddingHorizontal: 30,
+    marginBottom: 20,
+    borderRadius: 8,
+    shadowColor: '#000',
+    shadowOpacity: 0.08,
+    shadowRadius: 2,
+    borderLeftWidth: 5,
+    borderLeftColor: '#311e00ff',
+  },
+  serviceText: {
+    fontSize: 16,
+    color: '#241c0ed0',
+    fontWeight: '400',
+    textAlign: 'center',
+    fontFamily: 'Times New Roman',
+  },
+
+});
